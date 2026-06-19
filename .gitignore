@@ -1,0 +1,34 @@
+# ---- OS / editor junk ----
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+venv/
+.venv/
+env/
+
+# ---- Model weights / checkpoints (too large for git, use releases) ----
+*.pth
+*.pth.tar
+*.ckpt
+*.pt
+
+# ---- Datasets (large + license-restricted, e.g. Cityscapes / CAMELS-GB) ----
+L3-Segmentation/frankfurt/
+L3-Segmentation/frankfurt-val/
+CityscapesDataset/
+data/
+
+# ---- Generated outputs ----
+L3-Segmentation/predictions/
+predictions/
+*.backup

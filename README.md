@@ -9,7 +9,12 @@ This repository contains several Deep Machine Learning course projects completed
 
 > **Note**: The *Time Series Forecasting* task (`L4-Time-Series-Forecasting`) was implemented in collaboration with my coursemate Justas Zubavičius as our group project.
 
-Below I describing each project’s objectives, data, methodology, and main code structure. Where relevant, I also reference the course requirements and how each project was evaluated.
+Below I describe each project’s objectives, data, methodology, and main code structure. Where relevant, I also reference the course requirements and how each project was evaluated.
+
+> **Note on data & weights**: Trained model weights, virtual environments, and the
+> datasets themselves (Cityscapes, CAMELS-GB) are **not** included in this
+> repository — they are large and/or license-restricted. The notebooks and code
+> document how to obtain and reproduce them.
 
 ---
 
